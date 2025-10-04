@@ -1,0 +1,109 @@
+body{
+    margin: 0;
+    background-color: bisque;
+}
+.head{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0;
+}
+.head ul{
+    display: flex;
+    gap: 10px;
+    }
+.head ul li {
+    list-style: none;
+    }
+.head ul li a{
+    text-decoration: none;
+    }
+.head ul li a button{
+    padding: 5px;
+    font-size: 15px;
+    background-color: brown;
+    color: #fff;
+    border-radius: 10px;
+}
+.name{
+    color: red;
+}
+.bttn{
+    display: flex;  
+    padding: 0px;
+      
+}
+.btn button{
+    background-color: rgb(160, 98, 23);
+    padding: 10px;
+    border-radius: 7px;
+    color: #fff;
+    margin-right: 5px;
+}
+.left-side{
+    width: 40%;
+}
+.banner{
+    background-color: bisque;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.right-side img{
+    width: 250px;
+}
+/* about section */
+main{
+    max-width: 800px;
+    background-color:aqua;
+    margin: 0 auto;
+}
+.all-about{
+    margin-top: 130px;
+}
+
+.about-area{
+   margin:auto
+}
+/* about discription */
+.about-allitems{
+    display: flex;
+    justify-content: space-around;text-align: center;
+}
+/* about heading */
+.about-heading{
+    text-align: center;
+}
+
+.what{
+    max-width: 1000px;
+    margin: auto;
+    background-color: darkgray;
+}
+.what-heading h2{
+    text-align: center;
+}
+.what-margin-area{
+    margin-top: 40px;
+}
+.what-area{
+    padding: 20px;
+}
+.skill-container{  
+}
+
+.skill-all-section{
+    margin-top: 130px;
+    margin-bottom: 60px;
+    display: flex;
+    gap: 40px;
+}
+.skill{
+    padding: 25px;
+    box-shadow: 0px 6px 50px 0px black;
+    border-radius: 7px;
+}
+/* .skill-discription{
+    
+} */
